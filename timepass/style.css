@@ -1,0 +1,58 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Comic Sans MS", cursive;
+  height: 100vh;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  animation: changeBg 24s infinite ease-in-out;
+  transition: background-image 1s ease-in-out;
+}
+
+.overlay {
+  background: rgba(0, 0, 0, 0.5);
+  color: #fff;
+  text-align: center;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.title {
+  font-size: 3rem;
+  color: #ffdd57;
+  text-shadow: 2px 2px #000;
+  margin-bottom: 1rem;
+  animation: bounce 2s infinite alternate;
+}
+
+.quote {
+  font-size: 1.6rem;
+  max-width: 80%;
+  animation: fadeIn 1s ease-in-out;
+}
+
+@keyframes bounce {
+  from { transform: translateY(0); }
+  to { transform: translateY(-15px); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+/* Background image transitions */
+@keyframes changeBg {
+  0%, 25% { background-image: url("IMG-20240122-WA0012.jpg"); }
+  26%, 50% { background-image: url("IMG_0019-1.jpg"); }
+  51%, 75% { background-image: url("20250124_224216.jpg"); }
+  76%, 100% { background-image: url("Snapchat-826044231.jpg"); }
+}
